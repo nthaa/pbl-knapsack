@@ -21,7 +21,7 @@ Fitness = total nilai - 50 x kelebihan berat (penalti, lambda = 50).
 | `hasil/` | Keluaran percobaan (tabel penyetelan, 10 seed, kurva, ringkasan JSON) |
 
 ## Cara menjalankan
-Butuh Python 3.10 atau lebih baru (dikembangkan dengan Python 3.13).
+Butuh Python 3.10 atau lebih baru (dikembangkan dengan Python 3.14).
 
 ```
 pip install -r requirements.txt
