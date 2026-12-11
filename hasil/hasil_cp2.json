@@ -1,0 +1,38 @@
+{
+  "algoritma": "GA",
+  "konfigurasi_final": {
+    "k": 3
+  },
+  "evaluasi_per_percobaan": 20100,
+  "algoritma_stat": {
+    "terbaik": 3826.0,
+    "terburuk": 3793.0,
+    "rata": 3811.8,
+    "sd": 10.008884941779367
+  },
+  "baseline_stat": {
+    "terbaik": 2904.0,
+    "terburuk": 2812.0,
+    "rata": 2844.6,
+    "sd": 32.94169934225549
+  },
+  "generasi_konvergen_rata": 171.9,
+  "hasil_per_seed": [
+    3793.0,
+    3804.0,
+    3826.0,
+    3805.0,
+    3819.0,
+    3808.0,
+    3809.0,
+    3818.0,
+    3813.0,
+    3823.0
+  ],
+  "pembanding": {
+    "nama": "Pemrograman dinamis (optimum eksak)",
+    "nilai": 3831.0,
+    "mencapai": 0,
+    "selisih_persen": 0.501174628034451
+  }
+}
