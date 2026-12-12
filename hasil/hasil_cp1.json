@@ -1,0 +1,314 @@
+{
+ "opt": 3831,
+ "ev": 20100,
+ "hasil": [
+  {
+   "seed": 0,
+   "fitness": 3772.0,
+   "nilai": 3772,
+   "berat": 685,
+   "layak": true
+  },
+  {
+   "seed": 1,
+   "fitness": 3775.0,
+   "nilai": 3775,
+   "berat": 688,
+   "layak": true
+  },
+  {
+   "seed": 2,
+   "fitness": 3774.0,
+   "nilai": 3774,
+   "berat": 687,
+   "layak": true
+  },
+  {
+   "seed": 3,
+   "fitness": 3782.0,
+   "nilai": 3782,
+   "berat": 688,
+   "layak": true
+  },
+  {
+   "seed": 4,
+   "fitness": 3779.0,
+   "nilai": 3779,
+   "berat": 680,
+   "layak": true
+  },
+  {
+   "seed": 5,
+   "fitness": 3786.0,
+   "nilai": 3786,
+   "berat": 687,
+   "layak": true
+  },
+  {
+   "seed": 6,
+   "fitness": 3757.0,
+   "nilai": 3757,
+   "berat": 682,
+   "layak": true
+  },
+  {
+   "seed": 7,
+   "fitness": 3785.0,
+   "nilai": 3785,
+   "berat": 685,
+   "layak": true
+  },
+  {
+   "seed": 8,
+   "fitness": 3796.0,
+   "nilai": 3796,
+   "berat": 688,
+   "layak": true
+  },
+  {
+   "seed": 9,
+   "fitness": 3785.0,
+   "nilai": 3785,
+   "berat": 686,
+   "layak": true
+  }
+ ],
+ "base": [
+  2823.0,
+  2892.0,
+  2818.0,
+  2824.0,
+  2904.0,
+  2823.0,
+  2856.0,
+  2828.0,
+  2812.0,
+  2866.0
+ ],
+ "kecil": {
+  "0.5": [
+   {
+    "seed": 0,
+    "fitness": 5145.0,
+    "nilai": 5623,
+    "berat": 1644,
+    "layak": false
+   },
+   {
+    "seed": 1,
+    "fitness": 5145.0,
+    "nilai": 5623,
+    "berat": 1644,
+    "layak": false
+   },
+   {
+    "seed": 2,
+    "fitness": 5145.0,
+    "nilai": 5623,
+    "berat": 1644,
+    "layak": false
+   },
+   {
+    "seed": 3,
+    "fitness": 5145.0,
+    "nilai": 5623,
+    "berat": 1644,
+    "layak": false
+   },
+   {
+    "seed": 4,
+    "fitness": 5145.0,
+    "nilai": 5623,
+    "berat": 1644,
+    "layak": false
+   },
+   {
+    "seed": 5,
+    "fitness": 5145.0,
+    "nilai": 5623,
+    "berat": 1644,
+    "layak": false
+   },
+   {
+    "seed": 6,
+    "fitness": 5145.0,
+    "nilai": 5623,
+    "berat": 1644,
+    "layak": false
+   },
+   {
+    "seed": 7,
+    "fitness": 5145.0,
+    "nilai": 5623,
+    "berat": 1644,
+    "layak": false
+   },
+   {
+    "seed": 8,
+    "fitness": 5145.0,
+    "nilai": 5623,
+    "berat": 1644,
+    "layak": false
+   },
+   {
+    "seed": 9,
+    "fitness": 5145.0,
+    "nilai": 5623,
+    "berat": 1644,
+    "layak": false
+   }
+  ],
+  "2.0": [
+   {
+    "seed": 0,
+    "fitness": 4098.0,
+    "nilai": 4928,
+    "berat": 1103,
+    "layak": false
+   },
+   {
+    "seed": 1,
+    "fitness": 4098.0,
+    "nilai": 4928,
+    "berat": 1103,
+    "layak": false
+   },
+   {
+    "seed": 2,
+    "fitness": 4098.0,
+    "nilai": 4928,
+    "berat": 1103,
+    "layak": false
+   },
+   {
+    "seed": 3,
+    "fitness": 4098.0,
+    "nilai": 4928,
+    "berat": 1103,
+    "layak": false
+   },
+   {
+    "seed": 4,
+    "fitness": 4098.0,
+    "nilai": 4928,
+    "berat": 1103,
+    "layak": false
+   },
+   {
+    "seed": 5,
+    "fitness": 4098.0,
+    "nilai": 4928,
+    "berat": 1103,
+    "layak": false
+   },
+   {
+    "seed": 6,
+    "fitness": 4098.0,
+    "nilai": 4968,
+    "berat": 1123,
+    "layak": false
+   },
+   {
+    "seed": 7,
+    "fitness": 4098.0,
+    "nilai": 4968,
+    "berat": 1123,
+    "layak": false
+   },
+   {
+    "seed": 8,
+    "fitness": 4098.0,
+    "nilai": 4928,
+    "berat": 1103,
+    "layak": false
+   },
+   {
+    "seed": 9,
+    "fitness": 4098.0,
+    "nilai": 4968,
+    "berat": 1123,
+    "layak": false
+   }
+  ],
+  "5.0": [
+   {
+    "seed": 0,
+    "fitness": 3824.0,
+    "nilai": 3829,
+    "berat": 689,
+    "layak": false
+   },
+   {
+    "seed": 1,
+    "fitness": 3828.0,
+    "nilai": 3833,
+    "berat": 689,
+    "layak": false
+   },
+   {
+    "seed": 2,
+    "fitness": 3825.0,
+    "nilai": 3825,
+    "berat": 687,
+    "layak": true
+   },
+   {
+    "seed": 3,
+    "fitness": 3828.0,
+    "nilai": 3833,
+    "berat": 689,
+    "layak": false
+   },
+   {
+    "seed": 4,
+    "fitness": 3816.0,
+    "nilai": 3816,
+    "berat": 685,
+    "layak": true
+   },
+   {
+    "seed": 5,
+    "fitness": 3820.0,
+    "nilai": 3820,
+    "berat": 685,
+    "layak": true
+   },
+   {
+    "seed": 6,
+    "fitness": 3828.0,
+    "nilai": 3833,
+    "berat": 689,
+    "layak": false
+   },
+   {
+    "seed": 7,
+    "fitness": 3818.0,
+    "nilai": 3823,
+    "berat": 689,
+    "layak": false
+   },
+   {
+    "seed": 8,
+    "fitness": 3821.0,
+    "nilai": 3826,
+    "berat": 689,
+    "layak": false
+   },
+   {
+    "seed": 9,
+    "fitness": 3827.0,
+    "nilai": 3827,
+    "berat": 688,
+    "layak": true
+   }
+  ]
+ },
+ "konv": [
+  2441.6,
+  2941.3,
+  3544.1,
+  3720.2,
+  3769.5,
+  3779.1
+ ]
+}
