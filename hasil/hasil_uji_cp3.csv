@@ -1,0 +1,6 @@
+no,skenario,masukan,skor,kategori,perlu_ditinjau,penjelasan
+0,tipikal,"{""stok"": 35, ""sisa_hari"": 60}",39.72222222222222,sedang,False,"Skor 39.7 masuk kategori sedang (ambang 30, 60). Aturan yang berperan: sedang-sedang (bobot 44 persen, menyumbang 17.8 poin); sedang-lama (bobot 22 persen, menyumbang 4.4 poin); tinggi-sedang (bobot 17 persen, menyumbang 10.8 poin); tinggi-lama (bobot 17 persen, menyumbang 6.7 poin)."
+1,batas bawah semesta,"{""stok"": 0, ""sisa_hari"": 0}",35.0,sedang,True,"Skor 35.0 masuk kategori sedang (ambang 30, 60). Aturan yang berperan: rendah-segera (bobot 100 persen, menyumbang 35.0 poin)."
+2,batas atas semesta,"{""stok"": 60, ""sisa_hari"": 120}",40.0,sedang,False,"Skor 40.0 masuk kategori sedang (ambang 30, 60). Aturan yang berperan: tinggi-lama (bobot 100 persen, menyumbang 40.0 poin)."
+3,transisi antarterm,"{""stok"": 45, ""sisa_hari"": 45}",58.75,sedang,True,"Skor 58.8 masuk kategori sedang (ambang 30, 60). Aturan yang berperan: sedang-sedang (bobot 25 persen, menyumbang 10.0 poin); tinggi-sedang (bobot 75 persen, menyumbang 48.8 poin)."
+4,kombinasi ekstrem,"{""stok"": 60, ""sisa_hari"": 0}",90.0,tinggi,False,"Skor 90.0 masuk kategori tinggi (ambang 30, 60). Aturan yang berperan: tinggi-segera (bobot 100 persen, menyumbang 90.0 poin)."

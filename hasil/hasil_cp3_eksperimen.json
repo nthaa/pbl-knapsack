@@ -1,0 +1,254 @@
+{
+  "kapasitas": 628,
+  "lambda_integrasi": 29.0,
+  "lambda_asli": 50.0,
+  "pengali": [
+    0.4,
+    1.6
+  ],
+  "rata_skor_semua_barang": 38.41433710118556,
+  "evaluasi_per_jalan": 20100,
+  "ga_spk_efektif": {
+    "terbaik": 3180.469474951589,
+    "terburuk": 3166.480200441785,
+    "rata": 3173.7597170056133,
+    "sd": 5.2178567755303
+  },
+  "acak_efektif": {
+    "terbaik": 2380.5262121508067,
+    "terburuk": 2228.0607189740763,
+    "rata": 2304.792181638804,
+    "sd": 56.87702609762781
+  },
+  "ga_tanpa_spk_asli": {
+    "terbaik": 3624.0,
+    "terburuk": 3599.0,
+    "rata": 3607.2,
+    "sd": 6.941021378570864
+  },
+  "fitness_ga_spk_per_seed": [
+    3180.469474951589,
+    3166.480200441785,
+    3169.0449696725545,
+    3168.384533775118,
+    3171.239081012195,
+    3180.2041416182556,
+    3178.320431211016,
+    3173.9031416182556,
+    3178.320431211016,
+    3171.230764544349
+  ],
+  "fitness_ga_tanpa_spk_per_seed": [
+    3604.0,
+    3605.0,
+    3610.0,
+    3599.0,
+    3606.0,
+    3612.0,
+    3624.0,
+    3602.0,
+    3605.0,
+    3605.0
+  ],
+  "ga_spk_semua_layak": true,
+  "ga_tanpa_spk_semua_layak": true,
+  "ga_spk_nilai_asli_per_seed": [
+    3584.0,
+    3498.0,
+    3541.0,
+    3496.0,
+    3602.0,
+    3572.0,
+    3589.0,
+    3482.0,
+    3589.0,
+    3537.0
+  ],
+  "dp_efektif": 3187.570910849025,
+  "dp_asli": 3630.0,
+  "selisih_terbaik_persen": 0.22278518960209429,
+  "selisih_rata_persen": 0.433282716830072,
+  "selisih_tanpa_spk_terbaik_persen": 0.1652892561983471,
+  "selisih_tanpa_spk_rata_persen": 0.628099173553724,
+  "pergeseran": {
+    "terbaik_ga_spk": {
+      "nilai_asli": 3584.0,
+      "nilai_efektif": 3180.469474951589,
+      "berat": 627,
+      "layak": true,
+      "jumlah_barang": 54,
+      "rata_skor_terpilih": 41.49803864739538
+    },
+    "terbaik_ga_tanpa_spk": {
+      "nilai_asli": 3624.0,
+      "nilai_efektif": 3176.344372387486,
+      "berat": 628,
+      "layak": true,
+      "jumlah_barang": 56,
+      "rata_skor_terpilih": 40.659013762857754
+    },
+    "masuk": [
+      2
+    ],
+    "keluar": [
+      8,
+      27,
+      47
+    ],
+    "skor_masuk": [
+      67.5
+    ],
+    "skor_keluar": [
+      6.555555555555555,
+      43.205128205128204,
+      53.75
+    ]
+  },
+  "dp_pilihan": {
+    "efektif": {
+      "nilai_asli": 3538.0,
+      "nilai_efektif": 3187.5709108490246,
+      "berat": 628,
+      "layak": true,
+      "jumlah_barang": 54,
+      "rata_skor_terpilih": 42.927367548946506
+    },
+    "asli": {
+      "nilai_asli": 3630.0,
+      "nilai_efektif": 3126.8538807486902,
+      "berat": 628,
+      "layak": true,
+      "jumlah_barang": 54,
+      "rata_skor_terpilih": 38.978133476524036
+    },
+    "barang_berbeda": 10
+  },
+  "dp_pergeseran": {
+    "masuk": [
+      {
+        "id": 2,
+        "nilai": 43.0,
+        "berat": 18,
+        "skor": 67.5,
+        "pengali": 1.21
+      },
+      {
+        "id": 30,
+        "nilai": 40.0,
+        "berat": 16,
+        "skor": 62.22,
+        "pengali": 1.147
+      },
+      {
+        "id": 43,
+        "nilai": 27.0,
+        "berat": 9,
+        "skor": 57.88,
+        "pengali": 1.095
+      },
+      {
+        "id": 71,
+        "nilai": 46.0,
+        "berat": 20,
+        "skor": 60.96,
+        "pengali": 1.132
+      },
+      {
+        "id": 75,
+        "nilai": 89.0,
+        "berat": 30,
+        "skor": 51.25,
+        "pengali": 1.015
+      }
+    ],
+    "keluar": [
+      {
+        "id": 1,
+        "nilai": 59.0,
+        "berat": 19,
+        "skor": 5.0,
+        "pengali": 0.46
+      },
+      {
+        "id": 3,
+        "nilai": 99.0,
+        "berat": 27,
+        "skor": 25.0,
+        "pengali": 0.7
+      },
+      {
+        "id": 6,
+        "nilai": 33.0,
+        "berat": 8,
+        "skor": 21.0,
+        "pengali": 0.652
+      },
+      {
+        "id": 8,
+        "nilai": 67.0,
+        "berat": 13,
+        "skor": 6.56,
+        "pengali": 0.479
+      },
+      {
+        "id": 91,
+        "nilai": 79.0,
+        "berat": 26,
+        "skor": 29.0,
+        "pengali": 0.748
+      }
+    ]
+  },
+  "sensitivitas": [
+    {
+      "pmin": 1.0,
+      "pmax": 1.0,
+      "berbeda": 0,
+      "masuk": 0,
+      "keluar": 0,
+      "nilai_asli": 3630.0,
+      "turun_persen": 0.0,
+      "rata_skor": 38.98
+    },
+    {
+      "pmin": 0.8,
+      "pmax": 1.2,
+      "berbeda": 6,
+      "masuk": 4,
+      "keluar": 2,
+      "nilai_asli": 3624.0,
+      "turun_persen": 0.17,
+      "rata_skor": 40.66
+    },
+    {
+      "pmin": 0.6,
+      "pmax": 1.2,
+      "berbeda": 6,
+      "masuk": 4,
+      "keluar": 2,
+      "nilai_asli": 3624.0,
+      "turun_persen": 0.17,
+      "rata_skor": 40.66
+    },
+    {
+      "pmin": 0.4,
+      "pmax": 1.6,
+      "berbeda": 10,
+      "masuk": 5,
+      "keluar": 5,
+      "nilai_asli": 3538.0,
+      "turun_persen": 2.53,
+      "rata_skor": 42.93
+    },
+    {
+      "pmin": 0.2,
+      "pmax": 1.8,
+      "berbeda": 14,
+      "masuk": 7,
+      "keluar": 7,
+      "nilai_asli": 3454.0,
+      "turun_persen": 4.85,
+      "rata_skor": 45.07
+    }
+  ]
+}

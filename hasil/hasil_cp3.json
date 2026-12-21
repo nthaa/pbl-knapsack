@@ -1,0 +1,12 @@
+{
+  "jenis_spk": "fuzzy",
+  "pola_integrasi": "B",
+  "versi_aturan": "v1.0",
+  "uji_unit_lulus": true,
+  "cakupan_tanpa_celah": true,
+  "optimisasi": {
+    "terbaik": 3180.469474951589,
+    "terburuk": 3166.480200441785,
+    "rata": 3173.7597170056133
+  }
+}

@@ -1,0 +1,6 @@
+masukan,versi_aturan,rekomendasi,keputusan_akhir,override,alasan
+"{""stok"": 35, ""sisa_hari"": 60}",v1.0,sedang,sedang,False,
+"{""stok"": 0, ""sisa_hari"": 0}",v1.0,sedang,sedang,False,
+"{""stok"": 60, ""sisa_hari"": 120}",v1.0,sedang,sedang,False,
+"{""stok"": 45, ""sisa_hari"": 45}",v1.0,sedang,tinggi,True,"Skor 58,75 hanya 1,25 poin di bawah ambang tinggi (60) dan stok 45 unit sudah mendekati batas atas; pengelola gudang menaikkan ke prioritas tinggi agar barang segera diproses."
+"{""stok"": 60, ""sisa_hari"": 0}",v1.0,tinggi,tinggi,False,
