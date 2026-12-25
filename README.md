@@ -1,8 +1,8 @@
 # PBL Sistem Cerdas (AI-201): Pemilihan Barang (Knapsack 0/1)
 
-Sistem pendukung keputusan tiga lapisan untuk memilih barang. Status saat ini: **Lapisan 1 (optimisasi, GA biner)** selesai pada Checkpoint 1 dan 2, dan **Lapisan 2 (SPK fuzzy Sugeno) terintegrasi dengan Pola B** pada Checkpoint 3. Lapisan 3 (pohon keputusan) dikerjakan pada Checkpoint 4.
+Sistem pendukung keputusan tiga lapisan untuk memilih barang. Status saat ini: **Lapisan 1 (optimisasi, GA biner)** selesai pada Checkpoint 1 dan 2, dan **Lapisan 2 (SPK fuzzy Sugeno) terintegrasi dengan Pola B** pada Checkpoint 3. **Lapisan 3 (perbandingan data-driven, pengujian, dan penyempurnaan hibrida)** dikerjakan pada Checkpoint 4.
 
-- Nama / NIM: Noorma Yunita / 26520014
+- Nama / NIM: Noorma Yunita / 26.52.0014
 - Data: **sintetis**, bukan fakta dunia nyata.
 
 ## Masalah
@@ -12,23 +12,24 @@ Fitness = total nilai - 50 x kelebihan berat (penalti, lambda = 50).
 
 ## Isi repositori
 
-| Berkas                                                                                                      | Fungsi                                                                                                        |
-| ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| `praktikum_w11_starter.py`                                                                                  | Inti GA dan PSO (seleksi, crossover, mutasi, `jalankan_ga`, `jalankan_pso`)                                   |
-| `proyek_template.py`                                                                                        | Checkpoint 1: instans knapsack, representasi biner, fitness, uji hitungan tangan, 10 seed vs baseline         |
-| `praktikum_w12_starter.py`                                                                                  | Alat evaluasi (statistik, kurva rata-rata, konvergensi, penyetelan satu faktor)                               |
-| `proyek_cp2_template.py`                                                                                    | Checkpoint 2: pembanding DP, penyetelan parameter, konfigurasi final, percobaan akhir                         |
-| `praktikum_w13_starter.py`                                                                                  | Alat inti SPK: normalisasi, skor tertimbang, Sugeno orde nol, kategori, daerah abu-abu, kontribusi aturan     |
-| `proyek_cp3_template.py`                                                                                    | Checkpoint 3: SPK fuzzy (2 masukan, 9 aturan), integrasi Pola B, uji unit, 5 skenario, override dan audit log |
-| `eksperimen_cp3.py`                                                                                         | Pembanding (acak, tanpa SPK, DP) dan sensitivitas rentang pengali                                             |
-| `knapsack_100.csv`                                                                                          | Data Lapisan 1 (100 barang: id, nilai, berat)                                                                 |
-| `barang_prioritas.csv`                                                                                      | Data Lapisan 2 dan 3 (500 barang).                                                                            |
-| Checkpoint 3 memakai 100 baris pertama sebagai instans terintegrasi; Checkpoint 4 memakai label `prioritas` |
-| `hasil/`                                                                                                    | Keluaran percobaan (tabel penyetelan, 10 seed, kurva, ringkasan JSON)                                         |
+| Berkas                     | Fungsi                                                                                                                                         |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| `praktikum_w11_starter.py` | Inti GA dan PSO (seleksi, crossover, mutasi, `jalankan_ga`, `jalankan_pso`)                                                                    |
+| `proyek_template.py`       | Checkpoint 1: instans knapsack, representasi biner, fitness, uji hitungan tangan, 10 seed vs baseline                                          |
+| `praktikum_w12_starter.py` | Alat evaluasi (statistik, kurva rata-rata, konvergensi, penyetelan satu faktor)                                                                |
+| `proyek_cp2_template.py`   | Checkpoint 2: pembanding DP, penyetelan parameter, konfigurasi final, percobaan akhir                                                          |
+| `praktikum_w13_starter.py` | Alat inti SPK: normalisasi, skor tertimbang, Sugeno orde nol, kategori, daerah abu-abu, kontribusi aturan                                      |
+| `praktikum_w14_starter.py` | Praktikum 14 Bagian A: confusion matrix, presisi/recall/F1, MAE/RMSE, pembagian berstrata, pohon menjadi aturan                                |
+| `proyek_cp4_template.py`   | Checkpoint 4: perbandingan baseline, SPK, pohon keputusan, hibrida v1.1; analisis kesalahan, sensitivitas                                      |
+| `proyek_cp3_template.py`   | Checkpoint 3: SPK fuzzy (2 masukan, 9 aturan), integrasi Pola B, uji unit, 5 skenario, override dan audit log                                  |
+| `eksperimen_cp3.py`        | Pembanding (acak, tanpa SPK, DP) dan sensitivitas rentang pengali                                                                              |
+| `knapsack_100.csv`         | Data Lapisan 1 (100 barang: id, nilai, berat)                                                                                                  |
+| `barang_prioritas.csv`     | Data Lapisan 2 dan 3 (500 barang). Checkpoint 3 memakai 100 baris pertama sebagai instans terintegrasi; Checkpoint 4 memakai label `prioritas` |
+| `hasil/`                   | Keluaran percobaan (tabel penyetelan, 10 seed, kurva, ringkasan JSON)                                                                          |
 
 ## Cara menjalankan
 
-Butuh Python 3.10 atau lebih baru (dikembangkan dengan Python 3.14).
+Butuh Python 3.10 atau lebih baru (dikembangkan dengan Python 3.13).
 
 ```
 pip install -r requirements.txt
@@ -88,3 +89,19 @@ GA mencapai 99,5% dari optimum; seluruh solusi akhir layak (berat <= 688).
 ## Versi
 
 Python 3.14, NumPy 2.5.4, matplotlib 3.11.2.
+
+## Checkpoint 4: perbandingan data-driven
+
+Jalankan `python praktikum_w14_starter.py` (18 uji) dan `python proyek_cp4_template.py`. Keluaran disimpan di `hasil/`
+(pindahkan dari folder kerja): `hasil_perbandingan.csv`, `aturan_pohon.txt`, `hasil_cp4.json`, `hasil_uji_cp3.csv`.
+
+Data uji 150 baris (30 persen, berstrata, seed 42), fitur turunan `rasio = nilai/berat`:
+
+| Model                                         | Akurasi uji | F1 makro uji |
+| --------------------------------------------- | ----------- | ------------ |
+| Baseline (kelas mayoritas)                    | 0,5933      | 0,3724       |
+| SPK Checkpoint 3 (skor >= 30 menjadi 1)       | 0,6000      | 0,5928       |
+| Pohon keputusan (kedalaman 2)                 | 0,9467      | 0,9455       |
+| Hibrida v1.1 (SPK + aturan rasio 2,0 dan 3,5) | 0,8933      | 0,8868       |
+
+Rekomendasi: hibrida dengan peninjauan manusia pada zona abu-abu. Perlu scikit-learn (lihat `requirements.txt`).
