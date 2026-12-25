@@ -1,0 +1,164 @@
+{
+  "seed": 42,
+  "jenis_tugas": "klasifikasi",
+  "versi_spk": "v1.1",
+  "kedalaman_pohon": 2,
+  "hasil": {
+    "Baseline (mayoritas/rata-rata)": {
+      "latih": {
+        "akurasi": 0.5971,
+        "f1_makro": 0.3739
+      },
+      "uji": {
+        "akurasi": 0.5933,
+        "f1_makro": 0.3724
+      }
+    },
+    "SPK Checkpoint 3": {
+      "latih": {
+        "akurasi": 0.5571,
+        "f1_makro": 0.5321
+      },
+      "uji": {
+        "akurasi": 0.6,
+        "f1_makro": 0.5928
+      }
+    },
+    "Pohon keputusan (kedalaman 2)": {
+      "latih": {
+        "akurasi": 0.9457,
+        "f1_makro": 0.9443
+      },
+      "uji": {
+        "akurasi": 0.9467,
+        "f1_makro": 0.9455
+      }
+    },
+    "Hibrida v1.1": {
+      "latih": {
+        "akurasi": 0.8971,
+        "f1_makro": 0.8899
+      },
+      "uji": {
+        "akurasi": 0.8933,
+        "f1_makro": 0.8868
+      }
+    }
+  },
+  "lulus_uji_unit": true,
+  "sensitivitas": {
+    "AMBANG_PRIORITAS (skor SPK untuk label 1, zona abu-abu)": [
+      [
+        20,
+        {
+          "akurasi": 0.88,
+          "f1_makro": 0.8693
+        }
+      ],
+      [
+        30,
+        {
+          "akurasi": 0.8971,
+          "f1_makro": 0.8899
+        }
+      ],
+      [
+        45,
+        {
+          "akurasi": 0.9086,
+          "f1_makro": 0.9058
+        }
+      ],
+      [
+        60,
+        {
+          "akurasi": 0.9057,
+          "f1_makro": 0.9038
+        }
+      ]
+    ],
+    "RASIO_RENDAH": [
+      [
+        1.5,
+        {
+          "akurasi": 0.8429,
+          "f1_makro": 0.826
+        }
+      ],
+      [
+        2.0,
+        {
+          "akurasi": 0.8971,
+          "f1_makro": 0.8899
+        }
+      ],
+      [
+        2.5,
+        {
+          "akurasi": 0.9257,
+          "f1_makro": 0.9224
+        }
+      ]
+    ],
+    "RASIO_TINGGI": [
+      [
+        3.0,
+        {
+          "akurasi": 0.9,
+          "f1_makro": 0.8909
+        }
+      ],
+      [
+        3.25,
+        {
+          "akurasi": 0.9057,
+          "f1_makro": 0.8986
+        }
+      ],
+      [
+        3.5,
+        {
+          "akurasi": 0.8971,
+          "f1_makro": 0.8899
+        }
+      ],
+      [
+        4.0,
+        {
+          "akurasi": 0.8829,
+          "f1_makro": 0.8755
+        }
+      ],
+      [
+        4.5,
+        {
+          "akurasi": 0.8629,
+          "f1_makro": 0.8557
+        }
+      ]
+    ]
+  },
+  "temuan_kesalahan": [
+    "SPK Checkpoint 3 salah pada 44.3% data latih (akurasi latih 0.5571, di bawah baseline 0.5971); galat terbesar adalah kelas sebenarnya 0 yang diprediksi 1 (84 dari 350 baris latih).",
+    "Pola penyebabnya: label ditentukan oleh rasio nilai/berat, bukan oleh stok atau sisa hari. Proporsi label 1 menurut kuartil rasio adalah 0.01; 0.37; 1.00; 1.00, sedangkan menurut kuartil sisa hari hanya 0.60; 0.59; 0.62; 0.57 (hampir datar).",
+    "Galat SPK tertinggi (0.65) terjadi pada kuartil terendah rasio (0.17 sampai 1.93), padahal hampir seluruhnya berkelas 0; SPK tidak melihat rasio sehingga tidak dapat memisahkan barang berkelas 0 pada kuartil ini."
+  ],
+  "catatan_perubahan": [
+    {
+      "perubahan": "SPK v1.0 -> hibrida v1.1: tambah aturan rasio nilai/berat. rasio < 2.0 -> 0; rasio >= 3.5 -> 1; di antaranya tetap mengikuti SPK (skor >= 30).",
+      "alasan": "Analisis kesalahan pada data latih menunjukkan label ditentukan hampir seluruhnya oleh rasio nilai/berat, sedangkan SPK hanya memakai stok dan sisa hari.",
+      "bukti": "Data latih saja: proporsi label 1 menurut kuartil rasio 0.01; 0.37; 1.00; 1.00. Batas 2.0 dan 3.5 dibulatkan dari batas kuartil 1 (1.93) dan awal kuartil 3 (3.52).",
+      "metrik_sebelum": "akurasi latih 0.5571, F1 makro latih 0.5321 (SPK v1.0)",
+      "metrik_sesudah": "akurasi latih 0.8971, F1 makro latih 0.8899 (hibrida v1.1)"
+    }
+  ],
+  "ancaman_validitas": [
+    "Data sintetis: label hampir deterministik terhadap rasio nilai/berat sehingga akurasi pohon (sekitar 0.95) mungkin jauh lebih tinggi daripada pada data nyata yang berderau.",
+    "Ukuran data uji kecil (150 baris): satu baris setara 0.67 poin persen akurasi, sehingga selisih kecil antarmodel tidak membuktikan keunggulan.",
+    "Fitur turunan rasio ditambahkan oleh peneliti setelah mengetahui bahwa label terkait nilai dan berat; fitur ini diberikan kepada kedua pendekatan, tetapi pilihannya dipengaruhi pengetahuan tentang dataset.",
+    "Pemetaan skor SPK ke label (skor >= 30) adalah kebijakan yang ditetapkan sebelum melihat hasil; ambang lain mengubah akurasi SPK (lihat sensitivitas).",
+    "Sebagian pengetahuan arah korelasi diperoleh dari seluruh 500 baris pada Checkpoint 3, dan angka uji putaran pertama sempat terlihat; batas aturan hibrida dipilih dari data latih saja dan tidak disetel ulang setelah melihat data uji.",
+    "Hanya satu pembagian acak (seed 42); pembagian lain dapat memberi angka berbeda."
+  ],
+  "rekomendasi": "Direkomendasikan pendekatan hibrida v1.1 dengan manusia dalam putaran (human-in-the-loop). Hibrida menaikkan akurasi uji SPK dari 0.600 menjadi 0.893 dan tetap transparan karena aturannya (rasio < 2.0, rasio >= 3.5, selain itu SPK) dapat dibaca dan dijelaskan kepada pengambil keputusan. Pohon kedalaman 2 sedikit lebih akurat (0.947) dan dapat dipakai sebagai pembanding, tetapi pada data sintetis ini selisihnya kecil dan belum tentu berlaku pada data nyata. Pengambil keputusan tetap meninjau barang di zona abu-abu (rasio 2.0 sampai 3.5) dan kasus berisiko tinggi sebelum keputusan akhir."
+}

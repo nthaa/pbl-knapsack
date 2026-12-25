@@ -1,0 +1,4 @@
+rasio <= 3.12 AND rasio <= 2.73 -> 0
+rasio <= 3.12 AND rasio > 2.73 -> 0
+rasio > 3.12 AND rasio <= 3.32 -> 1
+rasio > 3.12 AND rasio > 3.32 -> 1

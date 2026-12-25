@@ -1,0 +1,9 @@
+model,data,metrik
+Baseline (mayoritas/rata-rata),latih,"{""akurasi"": 0.5971, ""f1_makro"": 0.3739}"
+Baseline (mayoritas/rata-rata),uji,"{""akurasi"": 0.5933, ""f1_makro"": 0.3724}"
+SPK Checkpoint 3,latih,"{""akurasi"": 0.5571, ""f1_makro"": 0.5321}"
+SPK Checkpoint 3,uji,"{""akurasi"": 0.6, ""f1_makro"": 0.5928}"
+Pohon keputusan (kedalaman 2),latih,"{""akurasi"": 0.9457, ""f1_makro"": 0.9443}"
+Pohon keputusan (kedalaman 2),uji,"{""akurasi"": 0.9467, ""f1_makro"": 0.9455}"
+Hibrida v1.1,latih,"{""akurasi"": 0.8971, ""f1_makro"": 0.8899}"
+Hibrida v1.1,uji,"{""akurasi"": 0.8933, ""f1_makro"": 0.8868}"
